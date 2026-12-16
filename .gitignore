@@ -1,0 +1,7 @@
+*.o
+*.axf
+*.elf
+*.hex
+*.bin
+Objects/
+Listings/
