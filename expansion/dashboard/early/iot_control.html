@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SmartGlow IoT Control</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    button {
+      font-size: 24px;
+      padding: 10px 20px;
+      margin: 20px;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>SmartGlow IoT Light Control</h1>
+  <button onclick="sendCommand('o')">Turn ON</button>
+  <button onclick="sendCommand('f')">Turn OFF</button>
+
+  <script>
+    function sendCommand(cmd) {
+      fetch(`/send?cmd=${cmd}`)
+        .then(res => res.text())
+        .then(data => alert(data))
+        .catch(err => alert("Error sending command"));
+    }
+  </script>
+</body>
+</html>

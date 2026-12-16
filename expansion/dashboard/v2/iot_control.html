@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SmartGlow IoT Control</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 40px;
+    }
+    button, input[type="range"], input[type="number"] {
+      font-size: 18px;
+      margin: 10px;
+      padding: 8px 15px;
+      border-radius: 8px;
+    }
+    label {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>SmartGlow IoT Dashboard</h1>
+
+  <div>
+    <button onclick="sendCommand('o')">Turn ON</button>
+    <button onclick="sendCommand('f')">Turn OFF</button>
+  </div>
+
+  <div>
+    <label for="brightness">LED Brightness:</label><br>
+    <input type="range" id="brightness" min="0" max="100" value="100" onchange="updateBrightness(this.value)">
+    <span id="brightnessValue">100%</span>
+  </div>
+
+  <div>
+    <label for="timer">Auto-Off Timer (sec):</label><br>
+    <input type="number" id="timer" min="5" max="3600" step="1" value="30">
+    <button onclick="setTimer()">Set Timer</button>
+  </div>
+
+  <script>
+    function sendCommand(cmd) {
+      fetch(`/send?cmd=${cmd}`)
+        .then(res => res.text())
+        .then(alert)
+        .catch(() => alert("Failed to send command"));
+    }
+
+    function updateBrightness(val) {
+      document.getElementById("brightnessValue").textContent = val + "%";
+      fetch(`/send?cmd=b:${val}`);
+    }
+
+    function setTimer() {
+      const time = document.getElementById("timer").value;
+      fetch(`/send?cmd=t:${time}`)
+        .then(res => res.text())
+        .then(alert)
+        .catch(() => alert("Failed to set timer"));
+    }
+  </script>
+</body>
+</html>

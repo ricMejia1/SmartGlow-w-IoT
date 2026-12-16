@@ -1,0 +1,72 @@
+[
+  {
+    "path": "expansion/dashboard/early/app.py",
+    "source": "smartglow_iot_webserver/app.py",
+    "sha256": "d67c65c64f4e9d7e5701b56b7346cf1dabdc145632b977ad436ffc764366f9c6"
+  },
+  {
+    "path": "expansion/dashboard/early/iot_control.html",
+    "source": "smartglow_iot_webserver/iot_control.html",
+    "sha256": "9e0ab9f8875bf91e2e092d745431d3ed1bd8962bdd3b5b9d383aaff5eb6a2305"
+  },
+  {
+    "path": "expansion/firmware/early/smartglow_iot_enabled_from_original.s",
+    "source": "smartglow_iot_webserver/smartglow_iot_enabled_from_original.s",
+    "sha256": "62b74e2a5504438c8229d59121c3f445bd14983f7fa7c857e56517f3d88ddc5c"
+  },
+  {
+    "path": "expansion/firmware/early/smartglow_stm32_uart_usart1_pa10.s",
+    "source": "smartglow_iot_webserver/smartglow_stm32_uart_usart1_pa10.s",
+    "sha256": "2cdf1437989b53714e85fb3e454bc89531bff83888d7d2f4a96c12054c2295e5"
+  },
+  {
+    "path": "expansion/dashboard/v2/app.py",
+    "source": "smartglow_web_v2/app.py",
+    "sha256": "9160fde20522843b021c0a2b6682aca79d7e3a24af5e7cf168251f02d88fc4b6"
+  },
+  {
+    "path": "expansion/dashboard/v2/iot_control.html",
+    "source": "smartglow_web_v2/iot_control.html",
+    "sha256": "c6d8597b94e3c937f0a61eb30549db8b46fb663d66fae38ce0936b2402f55767"
+  },
+  {
+    "path": "expansion/firmware/v2/smartglow_final_with_timer.s",
+    "source": "smartglow_web_v2/smartglow_final_with_timer.s",
+    "sha256": "b2b4417caf18229734d3a01b4097b0357fa0be7ac83c880affdc2a5d0da938cd"
+  },
+  {
+    "path": "expansion/firmware/v2/smartglow_iot_autotimer_fixed.s",
+    "source": "smartglow_web_v2/smartglow_iot_autotimer_fixed.s",
+    "sha256": "1586693aa923049ec5329e8893f23f0401fc50225c0ac858a62f70dbfbde1175"
+  },
+  {
+    "path": "expansion/firmware/v2/smartglow_iot_pwm_timer.s",
+    "source": "smartglow_web_v2/smartglow_iot_pwm_timer.s",
+    "sha256": "7354f7a57cd73f6154b135b06ac9bc7153648b353cbdaf63c1a8fb40b713738e"
+  },
+  {
+    "path": "expansion/firmware/v2/smartglow_iot_pwm_timer_fixed.s",
+    "source": "smartglow_web_v2/smartglow_iot_pwm_timer_fixed.s",
+    "sha256": "7c589875e837ab08750121ca484155070c19935a332b32b665a143dad8799d2f"
+  },
+  {
+    "path": "expansion/firmware/v2/smartglow_with_dimming_and_timer.s",
+    "source": "smartglow_web_v2/smartglow_with_dimming_and_timer.s",
+    "sha256": "4ff6db75294ca28a2a2bd028f000a1eb9ecd48645feff47ff46c48bbf5720683"
+  },
+  {
+    "path": "expansion/firmware/v2/smartglow_with_dimming_and_timer_fixed.s",
+    "source": "smartglow_web_v2/smartglow_with_dimming_and_timer_fixed.s",
+    "sha256": "1160ebce5f80b3922a4c5c169a1dd1a909968231cbab6a8b0a8d5e844442c8a6"
+  },
+  {
+    "path": "expansion/firmware/mkr1000/MKR1000CODE.ino",
+    "source": "A-MKR1000CODE/MKR1000CODE/MKR1000CODE.ino",
+    "sha256": "8c2561391bf9310c9a045c09625e98adf5f41a0e0757a38c4b913127a2bec84d"
+  },
+  {
+    "path": "expansion/firmware/mkr1000/smartglow_stm32_uart_enabled.s",
+    "source": "A-MKR1000CODE/smartglow_stm32_uart_enabled.s",
+    "sha256": "24e5e9842576f900f5973c0023e353a866be65a05ce20c7b950ef69994010b5d"
+  }
+]
