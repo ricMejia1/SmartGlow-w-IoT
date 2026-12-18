@@ -1,6 +1,6 @@
 # SmartGlow IoT light system
 
-The Texas A&M ESET 349 SmartGlow demonstrated a prototype that used door and motion sensing to operate a physical light switch with a servo. An STM32 handled sensing and actuation. A Raspberry Pi hosted the Flask and JavaScript dashboard for monitoring and control. Ricardo Mejia contributed sensing, actuation and dashboard work and is credited in the [assembly source](Project.s).
+The Texas A&M ESET 349 SmartGlow demonstrated a prototype that used door and motion sensing to operate a physical light switch with a servo. An STM32 handled sensing and actuation. A Raspberry Pi hosted the Flask and JavaScript dashboard for monitoring and control. I contributed to sensing, actuation and dashboard work and is credited in the [assembly source](Project.s).
 
 [Demo photograph 1](docs/Demo1.jpg) · [Demo photograph 2](docs/Demo2.jpg)
 
