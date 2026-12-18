@@ -1,11 +1,7 @@
-# SmartGlow expansion review
+# Firmware and dashboard archive
 
-This local branch preserves firmware and web-interface snapshots from the Texas A&M ESET 349 SmartGlow team project. The public firmware snapshot and its review branch are separate from these unpublished additions.
+The early and v2 [STM32 snapshots](firmware/) cover UART, timing and dimming experiments. The MKR1000 directory preserves a separate Arduino bridge experiment. Rebuilding the assembly requires the target project and startup configuration.
 
-- The early and v2 dashboard directories each contain the archived Flask application and companion HTML.
-- The early and v2 firmware directories preserve alternative STM32 assembly snapshots for UART, timing and dimming.
-- The mkr1000 firmware directory contains the Arduino sketch and companion assembly from the separate bridge experiment.
+Both [dashboard versions](dashboard/) require Python, Flask, pySerial and access to /dev/serial0 at 9600 baud during startup. Run python app.py in the chosen version directory and open http://127.0.0.1:5000 on the same machine. The dashboards have no application authentication.
 
-The Python snapshots use Flask and pySerial and try to open hardware serial during startup. The v2 snapshot is configured to listen on all interfaces and has no application authentication. Treat the archive as local lab source. Do not expose the dashboard to a network. The archived variants are not claimed to work as a single tested stack.
-
-Static checks verified Python syntax, companion HTML files, and source hashes. No Flask server was started against a serial device and no firmware was flashed. Confirm matching variants, team credit, licensing, and hardware assumptions before any broader distribution. Classroom diagrams, photos, IDE and vendor files, and generated binaries remain outside this branch.
+The [manifest](source-manifest.json) records SHA-256 hashes for the original course files and release copies. Both app.py files were edited to bind to loopback. See the [bench review](dashboard/bench-review.md) for protocol details and hardware verification limits.

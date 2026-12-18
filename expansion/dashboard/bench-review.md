@@ -10,4 +10,4 @@ Both archived dashboards served their HTML in Flask test-client checks. A fake s
 | STM32 dimming and timer example | Recognizes both numeric command prefixes and accumulates digits. Exact end-of-command handling and the intended v2 pairing need a hardware bench check before a combined release. |
 | MKR1000 bridge sketch | Writes an uppercase command character. The inspected STM32 UART handlers use lowercase commands. A working bridge pairing has not been verified. |
 
-The public SmartGlow repository still contains its original assembly snapshot only. Before proposing a public expansion, confirm which firmware was demonstrated, agree the serial protocol with the team, check package licenses and ownership, and validate the command path on hardware. The archived Flask programs bind to all interfaces without application authentication and should stay in an isolated lab environment.
+The exact dashboard and firmware revisions used in the team demonstration are unknown. These archived configurations have not been verified together on hardware.

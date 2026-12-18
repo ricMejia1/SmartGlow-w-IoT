@@ -1,7 +1,9 @@
 # SmartGlow IoT light system
 
-This repository preserves the ARM assembly firmware from the SmartGlow team project. [Project.s](Project.s) contains initialization and control logic for the embedded light prototype, including GPIO, timing, and USART. The source uses ARM assembler directives. The original target project and startup configuration are required to rebuild and flash it.
+The Texas A&M ESET 349 SmartGlow team demonstrated a prototype that used door and motion sensing to operate a physical light switch with a servo. An STM32 handled sensing and actuation. A Raspberry Pi hosted the Flask and JavaScript dashboard for monitoring and control. Ricardo Mejia contributed sensing, actuation and dashboard work and is credited in the [assembly source](Project.s).
 
-The published tree contains the firmware snapshot. The separate dashboard, camera-side work, and course diagrams are held for review. See the [engineering portfolio project library](https://ricardomejia.dev/#projects) for project context.
+[Demo photograph 1](docs/Demo1.jpg) · [Demo photograph 2](docs/Demo2.jpg)
 
-[Local expansion review](expansion/README.md) covers the recovered dashboard and firmware variants.
+[Hardware schematic](docs/schematic.pdf) ([image](docs/Schematic.jpg)) · [Control flowchart](docs/flowchart.pdf) ([image](docs/FlowChart.jpg))
+
+The [firmware and dashboard archive](expansion/README.md) preserves multiple development versions. The exact revisions used together in the demonstration are unconfirmed. See the [command compatibility review](expansion/dashboard/bench-review.md) before selecting a pairing.
